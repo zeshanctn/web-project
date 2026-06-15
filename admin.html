@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CyberShield — Portal Admin</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Rajdhani:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body style="background: var(--bg-dark); color: var(--text-primary); padding: 40px 20px;">
+
+  <div class="admin-wrapper" style="max-width: 1000px; margin: 40px auto; background: var(--bg-card); padding: 35px; border-radius: 12px; border: 1px solid var(--border);">
+    
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 30px;">
+        <h1 style="font-family: var(--font-head); color: var(--accent); font-size: 1.8rem;"><i class="fa-solid fa-user-shield"></i> Control Matrix Center</h1>
+        <a href="index.html" class="btn btn-outline" style="text-decoration:none;"><i class="fa-solid fa-arrow-left"></i> Main Node</a>
+    </div>
+
+    <div style="background: var(--bg-card2); border: 1px solid rgba(0,255,136,0.1); padding: 25px; border-radius: 8px; margin-bottom: 35px;">
+       <h3 style="font-family: var(--font-head); color: var(--accent2); margin-bottom: 20px;"><i class="fa-solid fa-plus-circle"></i> Inject New Threat Vector</h3>
+       <form id="adminThreatForm" class="contact-form">
+           <div class="form-group"><label>Threat Title</label><input type="text" id="addTitle" required></div>
+           <div class="form-group"><label>Description Vector</label><input type="text" id="addDesc" required></div>
+           <div class="form-group">
+               <label>Threat Gravity</label>
+               <select id="addSeverity" style="background: var(--bg-dark); color:#fff; border: 1px solid var(--border); padding: 12px; width: 100%;">
+                  <option>Critical</option><option>High</option><option>Medium</option>
+               </select>
+           </div>
+           <button type="submit" class="btn btn-primary" style="margin-top:10px;"><i class="fa-solid fa-save"></i> Write to Mainframe</button>
+       </form>
+    </div>
+
+    <div style="background: var(--bg-card2); padding: 25px; border-radius: 8px; overflow-x: auto;">
+       <h3 style="font-family: var(--font-head); color: var(--accent); margin-bottom: 20px;"><i class="fa-solid fa-terminal"></i> Incident Reporting Ledger</h3>
+       <table style="width:100%; border-collapse:collapse; min-width: 550px;">
+          <thead>
+             <tr style="background: var(--bg-dark); color: var(--accent); border-bottom: 2px solid var(--border);">
+                 <th style="padding:12px; text-align:left;">Target Name</th>
+                 <th style="padding:12px; text-align:left;">Endpoint Email</th>
+                 <th style="padding:12px; text-align:left;">Classification</th>
+                 <th style="padding:12px; text-align:left;">Payload Details</th>
+             </tr>
+          </thead>
+          <tbody id="adminReportTableBody"></tbody>
+       </table>
+    </div>
+
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>

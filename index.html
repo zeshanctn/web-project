@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CyberShield — Cyber Awareness Matrix</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon"><i class="fa-solid fa-terminal" style="color:var(--accent);"></i></span>
+        <span class="logo-text">Cyber<span class="accent">Shield</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#threats">Threats</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="admin.html" style="color: var(--accent2); font-weight: bold;"><i class="fa-solid fa-user-gear"></i> Admin</a></li>
+      </ul>
+      <button class="nav-cta" onclick="location.href='#quiz'">Get Protected</button>
+    </div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-user-secret"></i>
+        <span>SYSTEM MATRIX: CORE SECURE</span>
+      </div>
+      <h1 class="hero-title">
+        Stay Safe in the
+        <span class="glitch-text">Digital World</span>
+      </h1>
+      <p class="hero-subtitle">
+        Learn how to protect yourself from hackers, phishing, malware, and other cyber threats. Your security starts with awareness.
+      </p>
+      <div class="hero-buttons">
+        <a href="#threats" class="btn btn-primary"><i class="fa-solid fa-terminal"></i> Explore Threats</a>
+        <a href="#quiz" class="btn btn-outline"><i class="fa-solid fa-key"></i> Take the Quiz</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><span class="stat-num">4.1B</span><span class="stat-label">Breached</span></div>
+        <div class="stat-item"><span class="stat-num">$8T</span><span class="stat-label">Global Cost</span></div>
+        <div class="stat-item"><span class="stat-num">95%</span><span class="stat-label">Human Error</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="cyber-circle">
+        <div class="circle-ring ring-1"></div>
+        <div class="circle-ring ring-2"></div>
+        <div class="circle-ring ring-3"></div>
+        <div class="circle-core"><i class="fa-solid fa-lock-open hacker-glow-lock"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="threats-section" id="threats">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Know Your Enemy</span>
+        <h2 class="section-title">Common Cyber Threats</h2>
+      </div>
+      <div class="threats-grid" id="dynamicThreats"></div>
+    </div>
+  </section>
+
+  <section class="tips-section" id="tips">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Stay Protected</span>
+        <h2 class="section-title">Top Security Tips</h2>
+      </div>
+      <div class="tips-layout">
+        
+        <div class="tips-image-col">
+          <div class="shield-display">
+            <div class="shield-bg"></div>
+            <div class="shield-items">
+              <div class="shield-badge top">
+                <div class="hacker-lock-circle">
+                  <div class="hlc-ring hlc-ring1"></div>
+                  <div class="hlc-ring hlc-ring2"></div>
+                  <div class="hlc-core"><i class="fa-solid fa-lock security-lock-node"></i></div>
+                </div>
+                <span class="badge-label">2FA SECURE</span>
+              </div>
+              <div class="shield-badge left"><i class="fa-solid fa-shield"></i> VPN ACTIVE</div>
+              <div class="shield-main-icon"><i class="fa-solid fa-user-shield"></i></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tips-cards-col" id="dynamicTips"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quiz-section" id="quiz">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Test Yourself</span>
+        <h2 class="section-title">Cyber Awareness Quiz</h2>
+      </div>
+      <div class="quiz-box">
+        <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="progressFill"></div></div>
+        <div class="quiz-question-wrap" id="questionWrap">
+          <span class="q-counter" id="qCounter">Loading...</span>
+          <h3 class="q-text" id="qText"></h3>
+          <div class="q-options" id="qOptions"></div>
+        </div>
+        <div class="quiz-result" id="quizResult" style="display:none; flex-direction:column; align-items:center;">
+          <div id="resultIcon" style="margin-bottom:15px;"></div>
+          <h3 id="resultTitle">Score</h3>
+          <p id="resultMsg" style="margin-bottom:20px; color:var(--text-muted);"></p>
+          <button class="btn btn-primary" onclick="restartQuiz()"><i class="fa-solid fa-rotate-left"></i> Try Again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header"><span class="section-tag">Get In Touch</span><h2 class="section-title">Report a Threat</h2></div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-item"><i class="fa-solid fa-envelope"></i><div><strong>Email Us</strong><br><span>malikzeeshan@gmail.com</span></div></div>
+          <div class="contact-item"><i class="fa-solid fa-phone"></i><div><strong>Helpline</strong><br><span>+923197129516</span></div></div>
+        </div>
+        <form class="contact-form" id="incidentReportForm">
+          <div class="form-group"><label>Your Name</label><input type="text" id="repName" required /></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="repEmail" required /></div>
+          <div class="form-group"><label>Type of Threat</label>
+            <select id="repType">
+              <option>Phishing Email</option><option>Ransomware Attack</option><option>Identity Theft</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Description</label><textarea id="repDesc" rows="4" required></textarea></div>
+          <button type="submit" class="btn btn-primary full-width"><i class="fa-solid fa-paper-plane"></i> Submit Report</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 CyberShield Pakistan. Matrix Firewalls Active.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

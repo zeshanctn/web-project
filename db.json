@@ -1,0 +1,67 @@
+{
+  "threats": [
+    {
+      "id": 1,
+      "title": "Phishing",
+      "icon": "fa-fish-fins",
+      "color": "red",
+      "badge": "High Risk",
+      "desc": "Fraudulent emails, messages, or websites designed to steal your credentials, financial info, and personal data.",
+      "points": ["Fake bank emails", "Spoofed login pages", "Urgent wire transfer requests"],
+      "severity": "Critical"
+    },
+    {
+      "id": 2,
+      "title": "Ransomware",
+      "icon": "fa-virus",
+      "color": "orange",
+      "badge": "High Risk",
+      "desc": "Malicious software that encrypts your files and demands payment to restore access. Costs billions yearly.",
+      "points": ["File encryption attacks", "Hospital system shutdowns", "Corporate data hostage"],
+      "severity": "Critical"
+    },
+    {
+      "id": 3,
+      "title": "Social Engineering",
+      "icon": "fa-user-secret",
+      "color": "purple",
+      "badge": "Medium Risk",
+      "desc": "Psychological manipulation that tricks people into revealing confidential information or performing actions.",
+      "points": ["Impersonation calls", "Pretexting scams", "Baiting attacks"],
+      "severity": "High"
+    }
+  ],
+  "tips": [
+    {
+      "id": 1,
+      "num": "01",
+      "icon": "fa-lock",
+      "title": "Use Strong, Unique Passwords",
+      "desc": "Create passwords with 12+ characters mixing letters, numbers, and symbols. Use a password manager."
+    },
+    {
+      "id": 2,
+      "num": "02",
+      "icon": "fa-key",
+      "title": "Enable Two-Factor (2FA)",
+      "desc": "Add an extra security layer. Even if hackers get your password, they can't access your accounts."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "q": "You receive an email from 'paypa1.com' asking to verify your account. What do you do?",
+      "options": ["Click the link and verify", "Ignore and delete — it's a phishing attempt", "Reply asking for more details", "Forward to your friends"],
+      "correct": 1,
+      "explain": "The domain 'paypa1.com' uses a number '1' instead of 'l'. Always check URLs carefully!"
+    },
+    {
+      "id": 2,
+      "q": "What makes a password STRONGEST?",
+      "options": ["Your birthday + name", "Password123!", "T#9kL!mQ2@rX", "abc123"],
+      "correct": 2,
+      "explain": "A strong password uses random letters, numbers, and symbols with 12+ characters."
+    }
+  ],
+  "reports": []
+}
